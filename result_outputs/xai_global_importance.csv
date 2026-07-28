@@ -1,0 +1,23 @@
+,mean_abs_shap
+n_Access Resource,1.2907917
+n_Start Quiz,0.6702783
+n_Work on Quiz,0.5972988
+n_events,0.5839179
+n_Submit Quiz,0.5559853
+events_per_day,0.5182303
+n_Review Quiz,0.33391213
+prefix_hours,0.2770807
+quiz_share,0.25618196
+n_View Forum,0.24531624
+n_Access Course,0.22900698
+n_View Quiz,0.19734113
+n_distinct_activities,0.17237674
+n_View Assignment,0.1639149
+n_View Page,0.12536742
+n_Other,0.077808425
+n_Post in Forum,0.031824917
+n_Submit Assignment,0.013508727
+n_Forum Subscribe,0.0
+n_Work on Assignment,0.0
+n_View Grades,0.0
+n_Feedback,0.0

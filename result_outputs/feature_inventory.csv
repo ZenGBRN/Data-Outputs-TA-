@@ -1,0 +1,23 @@
+No.,Feature
+1,n_Access Course
+2,n_Access Resource
+3,n_View Forum
+4,n_View Quiz
+5,n_Start Quiz
+6,n_Work on Quiz
+7,n_Other
+8,n_Submit Quiz
+9,n_View Assignment
+10,n_Submit Assignment
+11,n_Review Quiz
+12,n_Post in Forum
+13,n_Forum Subscribe
+14,n_View Page
+15,n_View Grades
+16,n_Feedback
+17,n_Work on Assignment
+18,n_events
+19,n_distinct_activities
+20,prefix_hours
+21,events_per_day
+22,quiz_share
